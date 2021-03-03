@@ -1,4 +1,4 @@
-#This code was pulled from https://github.com/RocketChat/Rocket.Chat/blob/develop/docker-compose.yml and used to create my Rocket.Chat YAML file.
+``#This code was pulled from https://github.com/RocketChat/Rocket.Chat/blob/develop/docker-compose.yml and used to create my Rocket.Chat YAML file.
 version: '2'
 
 services:
@@ -100,4 +100,4 @@ services:
   #    - 80:80
   #    - 443:443
   #  volumes:
-  #    - /var/run/docker.sock:/var/run/docker.sock
+  #    - /var/run/docker.sock:/var/run/docker.sock``
